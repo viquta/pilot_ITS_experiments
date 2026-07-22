@@ -1,6 +1,6 @@
 # pilot_ITS_experiments
 
-These experiments are part of my bachelor's work and are intended to explore what is possible in the design of a minimal viable intelligent tutoring system (ITS) using multi-agent LLMs with A2A and MCP.
+These experiments are not directly part of my bachelor's work but are intended to explore what is possible in the design of a minimal viable intelligent tutoring system (ITS) using multi-agent LLMs with A2A and MCP.
 
 ## Goals
 
