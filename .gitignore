@@ -16,3 +16,6 @@ env/
 
 # Temporary files
 ~$*
+
+## IDEs
+.vscode/
