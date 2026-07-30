@@ -1,6 +1,18 @@
 # pilot_ITS_experiments
 
-These experiments are not directly part of my bachelor's work but are intended to explore what is possible in the design of a minimal viable intelligent tutoring system (ITS) using multi-agent LLMs with A2A and MCP.
+These experiments are not directly part of my bachelor's work but are intended to explore what is possible in the design of a minimal viable intelligent tutoring system (ITS) using multi-agent LLMs with an ad-hoc A2A and MCP.
+
+## Status and scope
+
+**This is exploratory pilot work, not thesis work.** Nothing here is a thesis deliverable:
+no thesis has been applied for or begun. The purpose is to learn what these tools can do and
+to find out which ideas are even technically feasible, well before any formal proposal
+exists.
+
+Consequently, the experiments in this repository are **not** a plan of record. Whatever a
+future thesis might investigate would be decided at that time, and would very likely differ
+from what is tried here — several experiments below exist precisely to find out that an idea
+*doesn't* work, which is a good outcome for a pilot and a bad one for a plan.
 
 ## Goals
 
@@ -9,6 +21,18 @@ Here are the main goals of this project:
 - Try out different MCP servers, including MCP lab concepts
 - Learn more about A2A
 - Explore and implement architectures similar to the ones described in the references below
+- Probe whether a persistent, probabilistic misconception model can double as a cache over
+  earlier diagnostic inference — and where that reuse becomes unsafe
+
+## Experiments
+
+Two strands live here:
+
+- `MCP_Experiments/` and `Agent_experiments/` — the original standalone spikes: a symbolic
+  calculus MCP server and a local-model agent demo. Kept as pedagogical reference.
+- `components/` and `experiments/` — a component gallery of minimal "hello X" primitives plus
+  a set of small, falsifiable experiments built on them. See
+  [POC_PROGRAM.md](POC_PROGRAM.md) for the index, how to run them, and results so far.
 
 ## Data attribution
 
