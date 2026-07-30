@@ -1,10 +1,14 @@
 # Proof-of-Concept Program — Persistent Misconception Model as Diagnosis Cache
 
 This branch (`poc/misconception-cache`) hosts a set of small, falsifiable experiments that
-de-risk the bachelor-thesis exposé *"The Learner Model as Diagnosis Cache"* before the full
-build. Each experiment proves one load-bearing claim; each runs in seconds–minutes on
-synthetic learners and the (Eedi) corpus, with no human data and no paid inference (local
-Gemma via Ollama).
+probe one design idea: **a persistent, probabilistic misconception model that doubles as a
+cache over earlier diagnostic inference.** Each experiment tests one load-bearing claim and
+runs in seconds–minutes on synthetic learners and the Eedi corpus, with no human data and
+no paid inference (local Gemma via Ollama).
+
+This is exploratory pilot work. Nothing here is a deliverable for any formal project, and
+the experiment set is not a plan of record — several exist specifically to find out that an
+idea does *not* work.
 
 ## Layout
 
@@ -33,19 +37,20 @@ MCP_Experiments/ , Agent_experiments/   KEPT as pedagogical reference (calculus 
 
 Minimal high-signal path: **0 → 2 → 4 → 7** (3 of 4 done). Test suite: 57 passing.
 
-## Findings that change the thesis
+## Findings so far
 
 1. **Rules must be item-template scoped, not per-misconception.** Eedi averages 2.7 labelled
    rows per misconception and 34% of rows reference a figure. A global rule library is not
    viable (POC-0).
-2. **§5's "10–15 carefully validated misconceptions" needs revising.** One construct slice
-   supports ~7 rules at ≥4 validating rows. Reaching 10–15 needs several template parsers or
-   explicit acceptance of thin evidence (POC-0).
+2. **A target of 10–15 validated misconceptions needs more than one slice.** One construct
+   slice supports ~7 rules at ≥4 validating rows. Reaching 10–15 needs several template
+   parsers or explicit acceptance of thin evidence (POC-0).
 3. **Reuse eligibility is bounded by rules' logical independence, not their count.** Removing
    2 collision-prone rules raised the reuse ceiling 31.3% → 56.7%. Adding rules can *lower*
    it. KB curation is an efficiency lever (POC-4).
 4. **Same canonical answer ≠ same misconception, empirically.** 3 `(item, answer)` pairs carry
-   two different expert labels — the exposé's §1.3 argument, confirmed in data (POC-3).
+   two different expert labels — so value equality cannot stand in for diagnostic
+   equality (POC-3).
 
 ## Running
 

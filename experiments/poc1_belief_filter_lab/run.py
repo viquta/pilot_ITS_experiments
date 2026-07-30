@@ -1,6 +1,6 @@
 """POC-1 - BKT-inspired belief filter lab.
 
-Retires the risk that the redefined HMM math (exposé §3.2) does not update
+Retires the risk that the redefined HMM math does not update
 sensibly. Prints three scripted trajectories, each demonstrating one property
 that standard BKT would get wrong for a *misconception* latent:
 

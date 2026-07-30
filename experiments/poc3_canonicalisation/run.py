@@ -1,6 +1,7 @@
 """POC-3 - T1 canonicalisation: zero false-equivalence by construction.
 
-Retires the risk that the exposé's §1.3 claim is not real or not testable. T1 maps
+Retires the risk that the zero-false-equivalence claim is not real or not
+testable. T1 maps
 (item_version, raw_answer) -> canonical form. It is shared across all learners, is
 a pure function, and is claimed to have a **zero false-equivalence rate by
 construction**.
@@ -28,7 +29,7 @@ from components.canonicalise import canonical_key, to_fraction  # noqa: E402
 from components.eedi_loader import distractors, load_items  # noqa: E402
 
 DEMO = [
-    # the exposé's own example (§1.3)
+    # the canonical worked example
     (r"\( \frac{2}{4} \)", r"\( 0.5 \)", r"\( \frac{1}{2} \)"),
     # presentation variants that must collapse
     (r"\( 2426.0 \)", r"\( 2426 \)"),

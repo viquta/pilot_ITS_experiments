@@ -1,6 +1,6 @@
 # POC-1 — BKT-inspired belief filter lab
 
-**Claim family:** belief/reuse mechanics · **De-risks:** the redefined HMM math (§3.2)
+**Claim family:** belief/reuse mechanics · **De-risks:** the redefined HMM math
 doesn't update sensibly.
 
 Feeds scripted observation sequences to one `BeliefFilter` and shows three properties

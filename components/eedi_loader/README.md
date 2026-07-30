@@ -11,7 +11,7 @@ built against.
 - `Item.has_image` → items referencing a figure; executable rules cannot parse these (34%
   of labelled rows)
 - `dev_holdout_split()` → deterministic hash split by QuestionId, so rules can be authored
-  on dev and frozen before held-out scoring (exposé §3.5)
+  on dev and frozen before held-out scoring
 
 Needs `data/eedi/train.csv` + `misconception_mapping.csv` — see [data/eedi/README.md](../../data/eedi/README.md).
 

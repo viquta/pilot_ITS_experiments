@@ -1,7 +1,7 @@
 # POC-4 — T2 rule matching and the ambiguity rate
 
 **Claim family:** belief/reuse mechanics + safety · **De-risks:** control-flow-by-set-cardinality
-isn't implementable, and "ambiguity rate" isn't a real measurable quantity (§1.3).
+isn't implementable, and "ambiguity rate" isn't a real measurable quantity.
 
 ```bash
 .venv/bin/python experiments/poc4_ambiguity/run.py   # tables + ambiguity.png
@@ -41,5 +41,6 @@ Removing just those two collision-prone rules moves the reuse ceiling from
 **So adding a rule can *lower* the system's reuse eligibility** by creating new collisions.
 Knowledge-base curation is therefore an **efficiency lever**, not merely a coverage
 question — and a KB should be scored on the independence of its rules, not their count.
-This bears directly on RQ3 and on the §5 scope decision about how many rules to author.
+This bears directly on how many rules are worth authoring, and on how a knowledge
+base should be scored.
 Locked in as a test.

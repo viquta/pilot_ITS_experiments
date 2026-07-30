@@ -1,4 +1,4 @@
-"""BKT-inspired two-state belief filter over a single misconception (exposé §3.2).
+"""BKT-inspired two-state belief filter over a single misconception.
 
 This is NOT Bayesian Knowledge Tracing applied unchanged. The latent object is
 "the learner holds misconception m", not "the skill is mastered", and the
@@ -32,8 +32,9 @@ from dataclasses import dataclass
 class MisconceptionParams:
     """Redefined observation + transition parameters for one misconception.
 
-    Defaults are placeholder mid-range values for the POC; the thesis sources
-    them from published ranges and runs a sensitivity sweep (exposé §3.7).
+    Defaults are placeholder mid-range values for this pilot. A serious study
+    would source them from published ranges and run a sensitivity sweep rather
+    than fixing them at a point estimate.
     """
 
     theta_express: float = 0.85  # P(O=1 | M=1): signature shown when held (< 1)
@@ -71,7 +72,7 @@ def age_belief(anchor_belief: float, dt: float, baseline: float, lambda_b: float
 
     A high belief falls toward the base rate rather than toward zero, and a low
     belief rises toward it: uncertainty increases in both directions, which is
-    the epistemically correct behaviour when no observation is made (§3.2).
+    the epistemically correct behaviour when no observation is made.
     """
     if dt < 0:
         raise ValueError("dt must be non-negative")
@@ -97,7 +98,7 @@ class BeliefFilter:
     def observe(self, signature_present: bool, remediation_event: bool = False) -> float:
         """One Bayes filter update. `signature_present` is O_t; set
         `remediation_event` when this episode followed remediation + passed
-        verification (the strongest invalidation signal, §3.3)."""
+        verification (the strongest invalidation signal)."""
         pr = self.params
         prior = self._predict(remediation_event)
         if signature_present:

@@ -1,4 +1,4 @@
-"""POC-4 success criteria: T2 cardinality drives routing (exposé §1.3)."""
+"""POC-4 success criteria: T2 cardinality drives routing."""
 from __future__ import annotations
 
 from collections import Counter

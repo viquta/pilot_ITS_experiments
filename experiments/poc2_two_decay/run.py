@@ -1,6 +1,6 @@
 """POC-2 - Two-decay separation demo (the principal design claim).
 
-"Learner state persists; cache validity expires" (exposé §3.2). Starting from a
+"Learner state persists; cache validity expires". Starting from a
 confidently-held misconception with NO further observations, we step elapsed time
 forward and track two quantities:
 

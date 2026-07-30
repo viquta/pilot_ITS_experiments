@@ -1,4 +1,4 @@
-"""POC-3 success criteria: T1 soundness (exposé §1.3)."""
+"""POC-3 success criteria: T1 soundness."""
 from __future__ import annotations
 
 from collections import defaultdict
@@ -9,8 +9,8 @@ from components.canonicalise import canonical_key, is_numeric, to_fraction
 from components.eedi_loader import DATA_DIR, load_items
 
 
-def test_exposes_own_example_collapses() -> None:
-    """The exposé cites 2/4, 0.5 and 1/2 as one value (§1.3)."""
+def test_canonical_example_collapses() -> None:
+    """2/4, 0.5 and 1/2 denote one value and must share one key."""
     keys = {canonical_key(x) for x in (r"\( \frac{2}{4} \)", r"\( 0.5 \)", r"\( \frac{1}{2} \)")}
     assert len(keys) == 1
 

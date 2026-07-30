@@ -12,7 +12,7 @@ Reports three things:
   [C] Precision - do the rules also avoid explaining answers they should not?
 
 Rules are authored against the dev split and frozen (KB_VERSION) before the
-held-out split is scored: the exposé's held-out-authoring countermeasure (§3.5).
+held-out split is scored: the held-out-authoring countermeasure.
 
     .venv/bin/python experiments/poc0_rule_authorability/run.py
 """
@@ -201,10 +201,10 @@ def main() -> None:
     print(f"      {all_valid} rules validated on >={MIN_EVIDENCE} rows, several at 90-100%.")
     print(f"  [2] >=10 executable rules in one slice?      {'MET' if core else 'NOT MET'}")
     print(f"      {all_valid + all_thin} rules pass, but only {all_valid} on >={MIN_EVIDENCE} rows.")
-    print("\n  FINDING FOR THE THESIS: the exposé's scope (§5) assumes 10-15 *carefully")
-    print("  validated* misconceptions. Eedi averages 2.7 labelled rows per misconception,")
-    print("  so a single construct slice cannot supply >=4 validating rows for 10+ rules.")
-    print("  Reaching that target requires either additional item-template parsers")
+    print("\n  FINDING: a target of 10-15 *carefully validated* misconceptions is not")
+    print("  reachable inside one construct slice. Eedi averages 2.7 labelled rows per")
+    print("  misconception, so one slice cannot supply >=4 validating rows for 10+ rules.")
+    print("  Reaching that many would require either additional item-template parsers")
     print("  (several slices) or explicitly accepting thin per-rule evidence.")
 
 

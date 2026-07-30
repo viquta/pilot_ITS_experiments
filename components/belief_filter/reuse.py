@@ -1,4 +1,4 @@
-"""Reuse-eligibility: the entitlement to skip diagnostic inference (exposé §3.2).
+"""Reuse-eligibility: the entitlement to skip diagnostic inference.
 
 This is deliberately a SEPARATE quantity from belief. The design's principal
 claim is "learner state persists; cache validity expires". Concretely:
@@ -8,7 +8,7 @@ claim is "learner state persists; cache validity expires". Concretely:
 
 Inference is skipped only when reuse-confidence exceeds a threshold tau AND the
 T2 rule match is unique (|set| = 1). lambda_c and tau are POLICY parameters
-(swept in the exposé's Experiment 2); lambda_b is a fixed model parameter.
+(swept in the closed-loop policy sweep, POC-7); lambda_b is a fixed model parameter.
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from .belief import MisconceptionParams, age_belief
 
 @dataclass(frozen=True)
 class ReusePolicy:
-    """Policy knobs governing reuse. Swept in Experiment 2 (§3.6)."""
+    """Policy knobs governing reuse. Swept in the closed-loop sweep (POC-7)."""
 
     tau: float = 0.60       # reuse-confidence threshold to permit a skip
     lambda_c: float = 0.20  # reuse-confidence decay rate (toward zero)

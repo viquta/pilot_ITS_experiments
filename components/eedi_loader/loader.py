@@ -127,8 +127,8 @@ def dev_holdout_split(
     """Deterministic split by QuestionId hash.
 
     Rules are authored on the dev split, then frozen before being evaluated on
-    the holdout — the exposé's held-out-authoring countermeasure against
-    closed-loop evaluation (§3.5). Hashing (rather than shuffling) keeps the
+    the holdout — the held-out-authoring countermeasure against closed-loop
+    evaluation. Hashing (rather than shuffling) keeps the
     split stable across runs and machines without storing an index.
     """
     if not 0.0 < holdout_fraction < 1.0:

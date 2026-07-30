@@ -15,7 +15,7 @@ the expert-labelled distractor on a majority of applicable items; 7 are validate
 rows, several at 93–100%. Precision is 86.7% (of rows where any rule fired, that fraction
 included the row's own expert label).
 
-## Findings that matter for the thesis
+## Findings
 
 **1. A *global* rule library is not viable; rules must be template-scoped.**
 Eedi has 4,370 labelled distractor rows over 1,604 misconceptions — a mean of **2.7 rows
@@ -25,11 +25,11 @@ circle-equation, quadratic-formula, square-root *and* inequality items). Rules a
 therefore scoped to a **parseable item template within a construct**. The chosen slice
 (subjects matching "Round") yields 134 parseable rows over 25 misconceptions.
 
-**2. The exposé's §5 scope target needs revising.** "10–15 *carefully validated*
-misconceptions" cannot be met inside one construct slice: at ≥4 validating rows per rule,
-one slice supports ~7. Reaching 10–15 validated rules requires **either** several
-item-template parsers (more slices) **or** explicitly accepting thin per-rule evidence.
-Worth settling before Phase 4.
+**2. A target of 10–15 validated misconceptions needs more than one slice.** At ≥4
+validating rows per rule, a single construct slice supports about 7. Getting to 10–15
+validated rules requires **either** several item-template parsers (more slices) **or**
+explicitly accepting thin per-rule evidence. Worth knowing before scoping any larger
+build on this corpus.
 
 **3. Two expert labels are mutually indistinguishable.** MID 2392 ("rounds too much") and
 1248 ("rounds too little") are applied inconsistently — each appears on both coarser and
@@ -47,6 +47,6 @@ The reuse-eligible fraction of a knowledge base is therefore bounded by its rule
 ## Method note
 
 Rules were authored on a deterministic dev split and frozen (`KB_VERSION`) before the
-held-out split was scored — the exposé's held-out-authoring countermeasure (§3.5). Rules
+held-out split was scored — the held-out-authoring countermeasure. Rules
 never predict the correct answer (asserted over the slice): a misconception rule must
 explain a *wrong* answer to license a diagnosis.

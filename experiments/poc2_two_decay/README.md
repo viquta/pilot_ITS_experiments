@@ -1,7 +1,7 @@
 # POC-2 — Two-decay separation (principal design claim)
 
 **Claim family:** belief/reuse mechanics · **De-risks:** the belief-vs-reuse separation
-— *"learner state persists; cache validity expires"* (§3.2) — doesn't actually hold.
+— *"learner state persists; cache validity expires"* — doesn't actually hold.
 
 From a confidently-held misconception with **no further observations**, elapsed time is
 stepped forward and two quantities are tracked:

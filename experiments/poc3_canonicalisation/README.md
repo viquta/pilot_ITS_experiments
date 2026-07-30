@@ -1,7 +1,7 @@
 # POC-3 — T1 canonicalisation: zero false-equivalence
 
 **Claim family:** efficiency + reuse safety · **De-risks:** the "zero false-equivalence by
-construction" claim (§1.3) isn't real or isn't testable.
+construction" claim isn't real or isn't testable.
 
 ```bash
 .venv/bin/python experiments/poc3_canonicalisation/run.py
@@ -18,7 +18,7 @@ construction" claim (§1.3) isn't real or isn't testable.
 | missed equivalences (same value, different key) | 0 |
 | raw strings collapsed | 166 (4.0%) |
 
-The exposé's own example works exactly: `2/4`, `0.5` and `1/2` all reduce to `n:1/2`
+The canonical example works exactly: `2/4`, `0.5` and `1/2` all reduce to `n:1/2`
 (keys are exact reduced fractions, so `1/3` needs no rounding). `n:1/2` alone absorbs 9
 corpus variants, including `\frac{11}{22}`.
 
@@ -34,8 +34,8 @@ in this corpus **3 `(item, canonical answer)` pairs carry two different expert
 misconception labels** — the same wrong answer on the same item, diagnosed differently by
 the annotators.
 
-This is exactly why the exposé claims zero error for T1 only, and treats the T3 false-hit
-rate as an empirical quantity expected to be non-zero. POC-4 measures the ambiguity that
+This is exactly why a zero-error claim is defensible for T1 only, and why the T3
+false-hit rate has to be treated as an empirical quantity expected to be non-zero. POC-4 measures the ambiguity that
 follows; POC-9 shows an embedding cache losing even T1's guarantee.
 
 **Distinction worth keeping:** soundness (no false hit) and completeness (no missed hit)

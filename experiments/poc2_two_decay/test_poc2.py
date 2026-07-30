@@ -1,4 +1,4 @@
-"""POC-2 success criteria as falsifiable tests (exposé §3.2)."""
+"""POC-2 success criteria as falsifiable tests."""
 from __future__ import annotations
 
 from components.belief_filter import (

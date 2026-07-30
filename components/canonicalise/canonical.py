@@ -1,4 +1,4 @@
-"""T1 canonicalisation: (item_version, raw_answer) -> canonical form (exposé §1.3).
+"""T1 canonicalisation: (item_version, raw_answer) -> canonical form.
 
 Tier 1 of the reuse architecture. Shared across learners, a pure function, and
 claimed to have a **zero false-equivalence rate by construction**: two answers
@@ -7,7 +7,7 @@ receive the same key only if they denote the same value.
 The guarantee is deliberately narrow. Canonicalisation can prove that `2/4`,
 `0.5` and `1/2` are the same *value*; it establishes nothing about whether two
 learners producing that value hold the same *misconception*. Representational
-equivalence is decidable here; diagnostic equivalence is not (§1.3). POC-9
+equivalence is decidable here; diagnostic equivalence is not. POC-9
 contrasts this against an embedding cache, where even the representational
 guarantee is lost.
 
@@ -80,8 +80,8 @@ _FRACTION = re.compile(
 def to_fraction(raw: str) -> Fraction | None:
     """Parse a single exact numeric value: decimal, fraction, or mixed number.
 
-    Using Fraction rather than Decimal makes the equivalences the exposé cites
-    (§1.3) exact and terminating: 2/4, 0.5 and 1/2 all reduce to the same value,
+    Using Fraction rather than Decimal makes the target equivalences exact and
+    terminating: 2/4, 0.5 and 1/2 all reduce to the same value,
     and 1/3 is represented without rounding.
 
     Symbolic fractions (\\frac{3}{2x}) are deliberately NOT parsed - they are not

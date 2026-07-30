@@ -1,7 +1,7 @@
 """POC-4 - T2 rule matching and the ambiguity rate.
 
 Retires the risk that control-flow-by-set-cardinality is not implementable and
-that "ambiguity rate" is not a real, measurable quantity (exposé §1.3).
+that "ambiguity rate" is not a real, measurable quantity.
 
 T2 maps (item_version, canonical_answer, kb_version) -> the SET of misconceptions
 whose executable rules reproduce the answer. Its cardinality decides control flow:

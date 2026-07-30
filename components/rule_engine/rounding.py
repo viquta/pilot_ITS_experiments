@@ -3,7 +3,7 @@
 An executable misconception rule needs a *structured* item, not prose. This
 module recognises the rounding-question templates that occur in Eedi and reduces
 them to `RoundingTask(value, mode, precision)`. Items it cannot parse are
-genuinely unsupported: they route to |set| = 0 in the T2 architecture (§1.3)
+genuinely unsupported: they route to |set| = 0 in the T2 architecture
 rather than being force-fitted.
 
 Templates recognised (all text-only):

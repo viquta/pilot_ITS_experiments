@@ -1,9 +1,9 @@
-"""T2 rule matching: executable misconception rules over rounding tasks (§1.3).
+"""T2 rule matching: executable misconception rules over rounding tasks.
 
 Each rule is an *executable procedure*: given a parsed item it predicts the answer
 a learner holding that misconception would produce. This is the precondition for
 representing misconceptions as rules at all — Orton (1983) found errors in this
-kind of task to be systematic and rule-governed rather than random (§2.3).
+kind of task to be systematic and rule-governed rather than random.
 
 Two deliberate design points, both load-bearing for the architecture:
 
@@ -12,7 +12,7 @@ Two deliberate design points, both load-bearing for the architecture:
    set is honest; forcing a single prediction would either over-claim or lose rows.
 
 2. **`match_rules` returns a SET of misconceptions**, and its cardinality drives
-   control flow (§1.3):
+   control flow:
        |set| = 1  unique   -> reuse eligible (with sufficient reuse-confidence)
        |set| > 1  ambiguous-> reuse prohibited, route to DIFFERENTIATE
        |set| = 0  unsupported -> full inference, else explicit unknown outcome
@@ -337,7 +337,7 @@ class T2Match:
 
     @property
     def is_unique(self) -> bool:
-        """Only a unique match may license reuse (§1.3)."""
+        """Only a unique match may license reuse."""
         return self.cardinality == 1
 
     @property
