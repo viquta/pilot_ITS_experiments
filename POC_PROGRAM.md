@@ -66,5 +66,15 @@ Minimal high-signal path: **0 → 2 → 4 → 7** (3 of 4 done). Test suite: 57 
 - Local LLM: **`gemma4:12b`** via Ollama (`http://localhost:11434`), reusing the wiring in
   `Agent_experiments/hello_agent.py`. Embeddings for POC-9 available via `nomic-embed-text`.
 - **Eedi corpus** ("Mining Misconceptions in Mathematics") is a Kaggle-auth download and is
-  not committed. Place `train.csv` + `misconception_mapping.csv` in `data/eedi/`. Until then
-  the loader falls back to a small synthetic fixture with the same schema so everything runs.
+  not committed. Place `train.csv` + `misconception_mapping.csv` in `data/eedi/`.
+
+## Corpus attribution
+
+> Jules King, L Burleigh, Simon Woodhead, Panagiota Kon, Perpetual Baffour, Scott Crossley,
+> Walter Reade, and Maggie Demkin. *Eedi - Mining Misconceptions in Mathematics.*
+> https://kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics, 2024. Kaggle.
+
+Licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); used for
+non-commercial academic research. All reported rates in this document are computed over that
+corpus. See [data/eedi/README.md](data/eedi/README.md) for licence terms and the list of
+derived material.

@@ -10,6 +10,24 @@ Here are the main goals of this project:
 - Learn more about A2A
 - Explore and implement architectures similar to the ones described in the references below
 
+## Data attribution
+
+This project uses the **Eedi — Mining Misconceptions in Mathematics** dataset:
+
+> Jules King, L Burleigh, Simon Woodhead, Panagiota Kon, Perpetual Baffour, Scott Crossley,
+> Walter Reade, and Maggie Demkin. *Eedi - Mining Misconceptions in Mathematics.*
+> https://kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics, 2024. Kaggle.
+
+Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+Used here for non-commercial academic research.
+
+**Changes / derived material.** The dataset files themselves are *not* redistributed in this
+repository (see `.gitignore`); obtain them from Kaggle as described in
+[data/eedi/README.md](data/eedi/README.md). This repository contains material *derived* from
+the dataset: an executable rule library keyed on Eedi `MisconceptionId`s, short quoted
+misconception names used as labels in code and reports, a dev/held-out split of the question
+set, and aggregate statistics computed over it.
+
 ## References
 
 ### Related work on multi-agent tutoring systems
