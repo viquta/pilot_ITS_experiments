@@ -17,5 +17,8 @@ env/
 # Temporary files
 ~$*
 
+# Eedi corpus (Kaggle-auth download; not redistributed). Synthetic fixtures are kept.
+data/eedi/*.csv
+
 ## IDEs
 .vscode/
